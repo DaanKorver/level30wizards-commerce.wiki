@@ -1,6 +1,6 @@
 # 💰 E-Commerce voor de Wizards
 
-Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elkaar kan zetten.
+Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elkaar kan zetten. (with rizz)
 
 ## ♻ Lifecycle Fases
 * [👀 Analyse fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%91%80-Analyse-Fase)
