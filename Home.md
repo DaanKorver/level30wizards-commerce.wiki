@@ -1,6 +1,6 @@
-# 🎵 Project Music - Responsible IT
+# 💰 E-Commerce voor de Wizards
 
-Sampler voor AI generated beats and samples.
+Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elkaar kan zetten.
 
 ## ♻ Lifecycle Fases
 * [👀 Analyse fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%91%80-Analyse-Fase)
@@ -9,7 +9,7 @@ Sampler voor AI generated beats and samples.
 * [🗺 Intergratie fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%97%BA-Intergratie-fase)
 * [🧪 Test fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%A7%AA-Test-fase)
 
-## 📖
+## 📖 Overig
 * [✅ Definition of Done]()
 * [☕ Conventies]()
 
