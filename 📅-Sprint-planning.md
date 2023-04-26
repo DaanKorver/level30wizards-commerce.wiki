@@ -18,7 +18,6 @@ Sprint 4 - 7 Jun.
 
 ## 😁 Sprint 1
 
-### Doelen
 - [ ] Debriefing goed laten keuren
 - [ ] Onderzoek afmaken en stack defineren
 - [ ] Begin maken aan de stack
