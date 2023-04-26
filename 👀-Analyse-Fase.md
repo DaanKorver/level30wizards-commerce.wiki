@@ -1,11 +1,11 @@
-## Tools
+# Tools
 Ik ga voor dit project een paar tools gebruiken voor het bijhouden van progressie.  
 - Project board: [Linear](#linearapp)
 - Planning: [Google Calendar](#google-calendar)
 - Gedragscriteria en Dashboard documentatie: [Notion](#notion)
 - Project / Lifecycle Documentatie: [Github Wiki](#github-wiki)
 
-### Sprints
+## Sprints
 Ik heb er voor gekozen om mijn 8 weken in te delen in 4 sprints (exclusief sprint 0). Aan het begin van iedere sprint staat een sprint planning ingeplanned waarbij ik ga defineren wat ik ga doen voor die aankomende sprint.
 
 - Sprint 0 - 19 Apr. -> 26 Apr.  
@@ -14,7 +14,7 @@ Ik heb er voor gekozen om mijn 8 weken in te delen in 4 sprints (exclusief sprin
 - Sprint 3 - 24 Mei -> 7 Juni
 - Sprint 4 - 7 Jun. -> 16 Juni (Eind presentatie dag)
 
-### Linear.app
+## Linear.app
 Voor mijn project board (agile) maak ik gebruik van [linear.app](https://linear.app/). Dit is een agile scrumboard die veel weg heeft van github project maar ik vind dit persoonlijk fijner werken en ben er aan gewent door mijn stage bij Level30Wizards. Ik heb linear zo ingericht dat er om de 2 weken een nieuwe sprint begint. Zo kan ik precies bijhouden wat ik binnen een bepaalde sprint wel of niet heb gehaald. 
 
 ![image](https://user-images.githubusercontent.com/30351629/233044635-da1a457a-be50-45cf-b86c-61002d99c61b.png)
@@ -28,18 +28,18 @@ Daarnaast is het met een user story lastig te bepalen wat nou daadwerkelijk de s
 Ik heb daarom besloten om niet met user stories te werken maar met issues binnen linear. Issues zijn veel conreter en beschrijven beter wat een taak nou inhoud omdat ze veel specifieker zijn. Het is wel belangrijk om de issues duidelijk, kort en bondig te beschrijven. Wanneer een issue te groot is en onoverzichtelijk, dan houd je het principe niet goed aan en is het beter om de desbetreffende issue op te delen in sub issues.
 
 
-### Google Calendar
+## Google Calendar
 Voor mijn planning gebruik ik Google calendar. Dit doe ik omdat ik het een fijne tool vind voor het plannen van evenementen en taken. Het is overzichtelijk en aangezien dit ook gelinked staat met mijn persoonlijke kalender heb ik makkelijk inzicht. Daarnaast is het heel makkelijk om events te plannen die zich om de 2 weken voortdoen (zoals de sprint planning).
 Link naar mijn [afstudeer kalender](https://calendar.google.com/calendar/u/1?cid=NGQ3NDUwMzUwNGZlOTk1ZDMwOWM1ODlhMWY0YzQxMGE2Y2ZlNzQ2YTQxYjRhODE2MTY2ZjEwYWIxYjYzNGVkZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 
 ![image](https://user-images.githubusercontent.com/30351629/233045241-f75bf4c1-7633-4e3e-91f4-9c6febd070db.png)
 
-### Notion
+## Notion
 Om een overzicht te houden van mijn planning, links die ik gebruik en voor het documenteren van gedragscriteria, gebruik ik Notion. Hierin heb ik een klein dashboard gemaakt voor overzicht wat alles voor de afstudeer periode bevat.
 
 ![image](https://user-images.githubusercontent.com/30351629/233045048-074dd2de-39c9-438c-b056-5f8d80dcc3b0.png)
 
-### Github Wiki
+## Github Wiki
 Vannuit de opleiding is ons geleerd om te werken via de Devlifecycle. Deze cycle bestaat uit 5 fases:
 - Analyse
 - Ontwerpen
