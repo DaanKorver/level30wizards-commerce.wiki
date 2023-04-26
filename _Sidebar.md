@@ -1,3 +1,6 @@
+# Welcome
+* [🏠 Home](https://github.com/DaanKorver/level30wizards-commerce/wiki)
+
 ## ♻ Lifecycle Fases
 * [👀 Analyse fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%91%80-Analyse-Fase)
 * [🖌 Ontwerp fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%96%8C-Ontwerp-Fase)
