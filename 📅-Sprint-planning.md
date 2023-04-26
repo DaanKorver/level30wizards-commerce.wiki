@@ -12,7 +12,9 @@ Sprint 4 - 7 Jun.
 # Doelen
 
 ## 😎 Sprint 0
-- [ ] Debriefing maken
+- [x] Defineren van de opdracht met Level30Wizards
+- [x] Debriefing maken
+- [x] Beginnen aan onderzoek
 
 ## 😁 Sprint 1
 
