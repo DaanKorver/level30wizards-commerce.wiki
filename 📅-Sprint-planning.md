@@ -1,6 +1,6 @@
 Tijdens mijn afstudeer project heb ik de periode ingedeeld in sprints. Voor iedere sprint ga ik een sprint planning doen die ik iedere keer met doelen defineer in mijn github Wiki.
 
-# Planning
+# Doelen
 
 ## 😎 Sprint 0
 - [ ] Debriefing maken
