@@ -2,10 +2,17 @@ Tijdens mijn afstudeer project heb ik de periode ingedeeld in sprints. Voor iede
 
 # Planning
 
-## Sprint 1
+## 😎 Sprint 0
+- [ ] Debriefing maken
+
+## 😁 Sprint 1
 
 ### Doelen
-- Debriefing goed laten keuren
-- Onderzoek afmaken en stack defineren
-- Begin maken aan de stack
-- Basis pagina met fetch naar de backend
+- [ ] Debriefing goed laten keuren
+- [ ] Onderzoek afmaken en stack defineren
+- [ ] Begin maken aan de stack
+- [ ] Basis pagina met fetch naar de backend
+
+## 🙂 Sprint 2
+## 😅 Sprint 3
+## 🤯 Sprint 4
