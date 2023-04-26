@@ -52,3 +52,4 @@ Al deze fases die ik doorloop documenteer ik binnen de Github wiki van de afstud
 ![image](https://user-images.githubusercontent.com/30351629/233045987-0eaab513-e0b6-4058-bfc2-c84f0e219c11.png)
 
 
+
