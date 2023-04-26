@@ -1,4 +1,4 @@
-# Welcome
+# Menu
 * [🏠 Home](https://github.com/DaanKorver/level30wizards-commerce/wiki)
 
 ## ♻ Lifecycle Fases
