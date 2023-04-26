@@ -1,6 +1,6 @@
 # 💰 E-Commerce voor de Wizards
 
-Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elkaar kan zetten. (with rizz)
+Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elkaar kan zetten
 
 ## ♻ Lifecycle Fases
 * [👀 Analyse fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%91%80-Analyse-Fase)
@@ -17,3 +17,9 @@ Een E-Commerce template stack waarmee je gemakkelijk en snel een webshop in elka
 ## 🔭 Navigeer door de repository
 * [💻 Code](https://github.com/DaanKorver/level30wizards-commerce)
 * [📝 Issues](https://github.com/DaanKorver/level30wizards-commerce/issues)
+
+## Credits
+- [Daan Korver](https://github.com/DaanKorver)
+- [Level30Wizards](https://level30wizards.com)
+
+[<img src="https://user-images.githubusercontent.com/30351629/234508871-14d3b803-9452-47d1-b5c1-912e8672402f.png" alt="Level30Wizards Merlin" width="100" />](https://level30wizards.com)
