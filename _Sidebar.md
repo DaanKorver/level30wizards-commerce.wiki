@@ -6,6 +6,7 @@
 * [🧪 Test fase](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%A7%AA-Test-fase)
 
 ## 📖 Overig
+* [📅 Sprint planning](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%93%85-Sprint-planning)
 * [✅ Definition of Done](https://github.com/DaanKorver/level30wizards-commerce/wiki/%E2%9C%85-Definition-of-Done)
 * [☕ Conventies](https://github.com/DaanKorver/level30wizards-commerce/wiki/%E2%98%95-Conventies)
 
