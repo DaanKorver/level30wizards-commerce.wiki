@@ -20,9 +20,17 @@ Sprint 4 - 7 Jun.
 
 - [x] Debriefing goed laten keuren
 - [x] Onderzoek afmaken en stack defineren
+- [x] Schetsen
+- [ ] Digitaal ontwerp
 - [ ] Begin maken aan de stack
 - [ ] Basis pagina met fetch naar de backend
 
 ## 🙂 Sprint 2
+- [ ] Meer Schetsen
+- [ ] Digitaal ontwerp
+- [ ] Begin maken aan de stack
+- [ ] Basis pagina met fetch naar de backend
+- [ ] Homepage
+
 ## 😅 Sprint 3
 ## 🤯 Sprint 4
