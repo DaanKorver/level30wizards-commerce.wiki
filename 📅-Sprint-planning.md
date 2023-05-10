@@ -18,8 +18,8 @@ Sprint 4 - 7 Jun.
 
 ## 😁 Sprint 1
 
-- [ ] Debriefing goed laten keuren
-- [ ] Onderzoek afmaken en stack defineren
+- [x] Debriefing goed laten keuren
+- [x] Onderzoek afmaken en stack defineren
 - [ ] Begin maken aan de stack
 - [ ] Basis pagina met fetch naar de backend
 
