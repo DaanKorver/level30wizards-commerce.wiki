@@ -1,1 +1,43 @@
-.
+Tijdens het bouwen ben ik begonnen met het initialiseren van een `Hydrogen` project. Omdat ik hiervoor nog veel setup moest doen ben ik daar mee begonnen. Hiervoor moest ik de zowel de `Hydrogen` docs als de docs van `Remix` gebruiken (omdat `Hydrogen` op `Remix` is gebouwd). Dit was iets wat ik al vervelend vond omdat ik constant moest wisselen van documentatie.
+
+## Frustraties 🫠
+Ik ben begonnen met het setupen van de CSS strategie. Hiervoor ging ik native CSS gebruiken doormiddel van CSS modules. Hiervoor had ik ook nog het idee om PostCSS te gebruiken zodat ik gebruik kon maken van de nieuwste CSS features (zoals nesting) en andere coole plugins. Helaas ging het niet allemaal zo soepel. PostCSS gaf veel problemen omdat het gewoon niet fijn werkte met `Remix`. Hierdoor is het niet gelukt om PostCSS te gebruiken en dit zorgde aan mijn kant al voor frustraties. Daarnaast was het inladen van CSS onnodig complex en gaf dit alleen maar meer frustaties. Ik moest voor ieder component de CSS appart exporteren tot page level zodat je per page alleen de CSS gebruikt die nodig is voor ieder component.
+
+Voorbeeld:
+
+Deze export word gedaan op component level. Er wordt een export gedaan van de styles. Nu is dit niet zo erg als je 1 laag die zit. Maar als een component 5 lagen diep zit, dan word het al gauw een zooitje.
+```js
+/* Voorbeeld component */
+import styles from './Example.css';
+
+export const links = () => [{rel: 'stylesheet', href: styles}];
+```
+
+Dit moet dan weer op page level ook worden gedaan zodat de CSS daadwerkelijk ge-inject wordt op de pagina.
+
+```js
+import { Foo, links as FooLinks } from '@components/Foo'
+import { Bar, links as BarLinks } from '@components/Bar'
+
+export const links: LinksFunction = () => {
+  return [
+    ...FooLinks(),
+    ...BarLinks(),
+  ];
+};
+
+export default function Index() {
+  return (
+    <>
+      <Foo/>
+      <Bar/>
+    </>
+  )
+}
+```
+
+## Overstap 🦿
+Na een paar weken kwam ik er toch al snel achter dat ik `Hydrogen` **niet** fijn vond werken als framework en heb daarom de keuze gemaakt om over te stappen naar `Next.js`. Doormiddel van de `@shopify/hydrogen-react` package kon ik nog steeds de handige hooks en componenten gebruiken die hydrogen sterker maken maar kan ik alle voordelen van `Next` ook gebruiken.
+
+Daarom heb ik 1 dag genomen om hiervoor alles over te zetten naar next en alles werkend te krijgen op github.
+
