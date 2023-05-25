@@ -36,8 +36,11 @@ export default function Index() {
 }
 ```
 
+### Hosting 🪿
+Een simple "click-to-deploy" zat er voor Hydrogen niet in als er met Vercel gehost moet worden. Hydrogen werkt goed samen als je gebruik kan maken van Oxygen, de hosting van shopify. Maar aangezien Vercel veel uitgebreider is en beschikt over Serverless functies gaat daar mijn persoonlijke voorkeur naar uit. Helaas ging het niet zo soepel dus was het voor nu geen optie. 
+
 ## Overstap 🦿
-Na een paar weken kwam ik er toch al snel achter dat ik `Hydrogen` **niet** fijn vond werken als framework en heb daarom de keuze gemaakt om over te stappen naar `Next.js`. Doormiddel van de `@shopify/hydrogen-react` package kon ik nog steeds de handige hooks en componenten gebruiken die hydrogen sterker maken maar kan ik alle voordelen van `Next` ook gebruiken.
+Na een paar weken kwam ik er toch al snel achter dat ik `Hydrogen` **niet** fijn vond werken als framework en heb daarom de keuze gemaakt om over te stappen naar `Next.js`. Doormiddel van de `@shopify/hydrogen-react` package kon ik nog steeds de handige hooks en componenten gebruiken die hydrogen sterker maken maar kan ik alle voordelen van `Next` ook gebruiken. Dit maakt het gebruiken van PostCSS ook een stuk makkelijker en kan ik met een klik op de knop gebruik maken van de hosting van Vercel!
 
 Daarom heb ik 1 dag genomen om hiervoor alles over te zetten naar next en alles werkend te krijgen op github.
 
