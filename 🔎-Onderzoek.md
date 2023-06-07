@@ -284,8 +284,8 @@ Voor de CSS strategy raad ik CSS modules aan met PostCSS. Hierdoor kunnen er plu
 
 ## Bronnen
 
-- [[Shopify Hydrogen](https://hydrogen.shopify.dev/)](https://hydrogen.shopify.dev/)
-- [[SvelteKit](https://kit.svelte.dev/)](https://kit.svelte.dev/)
-- [[Next.js](https://nextjs.org/)](https://nextjs.org/)
-- [[AskPhill](https://www.askphill.com/shopify-hydrogen-patta-tommy/)](https://www.askphill.com/shopify-hydrogen-patta-tommy/)
-- [[Vercel](https://vercel.com/)](https://vercel.com/)
+- [Shopify Hydrogen](https://hydrogen.shopify.dev/)
+- [SvelteKit](https://kit.svelte.dev/)
+- [Next.js](https://nextjs.org/)
+- [AskPhill](https://www.askphill.com/shopify-hydrogen-patta-tommy/)
+- [Vercel](https://vercel.com/)
