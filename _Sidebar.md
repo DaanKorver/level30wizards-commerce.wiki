@@ -11,6 +11,7 @@
 ## 📖 Overig
 * [📅 Sprint planning](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%93%85-Sprint-planning)
 * [✅ Definition of Done](https://github.com/DaanKorver/level30wizards-commerce/wiki/%E2%9C%85-Definition-of-Done)
+* [✉️ Debriefing](https://github.com/DaanKorver/level30wizards-commerce/wiki/%E2%9C%89%EF%B8%8F-Debriefing)
 * [☕ Conventies](https://github.com/DaanKorver/level30wizards-commerce/wiki/%E2%98%95-Conventies)
 * [🔎 Onderzoek](https://github.com/DaanKorver/level30wizards-commerce/wiki/%F0%9F%94%8E-Onderzoek)
 
