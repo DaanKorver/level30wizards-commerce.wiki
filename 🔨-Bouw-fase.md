@@ -44,7 +44,7 @@ Na een paar weken kwam ik er toch al snel achter dat ik `Hydrogen` **niet** fijn
 
 Daarom heb ik 1 dag genomen om hiervoor alles over te zetten naar next en alles werkend te krijgen op github.
 
-## Data fetching
+## Data fetching :books: 
 Voor de webshop maakt ik gebruik van Static Site Generation. Dit zorgt ervoor dat HTML wordt gegenereerd tijdens build time. Hier worden dan ook de nodige queries gedaan naar Shopify om de data op te halen. Om dit zo mooi mogelijk te laten gebeuren heb ik een stukje code geschreven die dit zo net mogelijk doet.
 ```js
 export const getStaticProps: GetStaticProps = async ({
@@ -75,7 +75,7 @@ export const getStaticProps: GetStaticProps = async ({
 
 Ik maak hier gebruik van Promise.allSetled. Hiermee kan je meerdere promises in 1x afhandelen. Wanneer er 1 promise rejected is, wordt het catch-block getriggered en krijg je een error.
 
-### Shopify react package
+### Shopify react package :shopping_cart: 
 Omdat ik gebruik maakt van React heeft Shopify een speciale package voor het maken van sites. Deze package komt met veel handige hooks. Een voorbeeld hiervan is `useCart()`. Deze hook helpt met het maken van een cart, dit scheelt heel veel code schrijven.
 
 ```js
