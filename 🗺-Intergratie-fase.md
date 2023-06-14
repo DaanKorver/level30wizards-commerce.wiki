@@ -3,4 +3,4 @@
 ## SSG
 Voor het project heb ik gebruik gemaakt van `GetStaticProps`, dit zorgt ervoor dat de pagina's statisch worden gegenereerd tijdens build time. Dit is voordelig voor performance.
 
-<img src="https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/5af5d29b-2b4b-4102-ae95-91d7613ee7a3" width="200" />
+<img src="https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/d46122e2-55a2-497b-8071-63c0b329ccf8" width="200" />
