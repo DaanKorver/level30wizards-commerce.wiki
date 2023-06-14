@@ -44,3 +44,56 @@ Na een paar weken kwam ik er toch al snel achter dat ik `Hydrogen` **niet** fijn
 
 Daarom heb ik 1 dag genomen om hiervoor alles over te zetten naar next en alles werkend te krijgen op github.
 
+## Data fetching
+Voor de webshop maakt ik gebruik van Static Site Generation. Dit zorgt ervoor dat HTML wordt gegenereerd tijdens build time. Hier worden dan ook de nodige queries gedaan naar Shopify om de data op te halen. Om dit zo mooi mogelijk te laten gebeuren heb ik een stukje code geschreven die dit zo net mogelijk doet.
+```js
+export const getStaticProps: GetStaticProps = async ({
+  params
+}) => {
+  try {
+    const layoutQuery = nextClient.getLayout()
+    const productQuery = nextClient.getProductByHandle({
+      handle: params?.slug as string,
+    })
+    const [layout, product] = await Promise.allSettled([
+      layoutQuery,
+      productQuery,
+    ])
+    return {
+      props: {
+        layout: (layout as PromiseFulfilledResult < GetLayoutQuery > ).value,
+        product: (product as PromiseFulfilledResult < GetProductByHandleQuery > ).value.productByHandle,
+      },
+    }
+  } catch (error) {
+    return {
+      notFound: true,
+    }
+  }
+}
+```
+
+Ik maak hier gebruik van Promise.allSetled. Hiermee kan je meerdere promises in 1x afhandelen. Wanneer er 1 promise rejected is, wordt het catch-block getriggered en krijg je een error.
+
+### Shopify react package
+Omdat ik gebruik maakt van React heeft Shopify een speciale package voor het maken van sites. Deze package komt met veel handige hooks. Een voorbeeld hiervan is `useCart()`. Deze hook helpt met het maken van een cart, dit scheelt heel veel code schrijven.
+
+```js
+export function CartDrawer(props: CartDrawerProps) {
+  const { lines } = useCart()
+  // Rest of component logic ...
+
+  return (
+    //Other markup
+    {lines?.length ? (
+      <>
+        {lines.map(line => (
+          <CartEntry key={line?.id} item={line as CartLine} />
+        ))}
+      </>
+    ) : null}
+  )
+}
+//Other markup
+```
+
