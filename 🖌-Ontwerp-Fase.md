@@ -3,30 +3,33 @@
 ## :writing_hand: Papieren schetsen
 Voordat ik begon met het digitale prototype, ben ik eerst gaan schetsen. Dit zijn een paar schetsen die ik heb gemaakt.
 
-![IMG_0198](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/d70589b3-08a7-4cd4-94e7-aa0e1af16428)
-![IMG_0199](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/d5c96807-3fa0-4eb8-9146-0d609d404e57)
-![IMG_0200](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/79592bd2-49e7-4f38-aac0-af4fb941c885)
-![IMG_0201](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/0cf38b43-7a8f-46fe-94e7-972b288f0313)
-![IMG_0202](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/c5823367-0e38-4f51-8b59-c39c85d5418c)
-![IMG_0203](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/38586a46-320c-4fbd-8b98-f88b3477c9e1)
+![IMG_0198](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/035ed6af-8aa9-432a-8f9f-3064ea94e9cc)
+![IMG_0199](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/ba772b25-251a-4cdd-911e-93d28afc3ac7)
+![IMG_0200](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/6ea42d25-099f-4d46-877a-649a93847c94)
+![IMG_0201](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/5a2eba9a-ee58-4d52-8983-03b393bc24a8)
+![IMG_0202](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/6f994570-e496-4d08-86f8-161c71ae097e)
+![IMG_0203](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/1817da4f-6855-4c20-98a0-0e7e2862eacb)
+
 
 ## :computer_mouse: Digitaal Ontwerp
 
 Na mijn schetsen ben ik ontwerpen gaan digitaliseren in Figma. Hierbij heb ik 2 versies gemaakt. Omdat ik nog niet wist wat voor product er op de website ging komen, heb ik eerst een versie gemaakt waar ik mobiele telefoons als product voorbeeld had gebruikt.
 
-![image](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/9518c3cc-0085-4c88-9e44-19d8c76b9eff)
+![Screenshot from 2023-06-14 10-03-20](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/006cae87-8fc3-45be-bf1d-7bd310454fa5)
 
 Al snel vond ik dit ontwerp niet fijn werken dus ben daarom verder gegaan met een ander ontwerp en product.
 
 ### 🍩 Donuts?!
 Ik ben verder gegaan met donuts als product en heb nog 2 bijpassende schetsen gemaakt om meer keuzue te hebben tijdens het maken van mijn digitale ontwerpen.
 
-![IMG_0205](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/5087cb93-4074-4668-a242-078cba470a8b)
-![IMG_0204](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/d8431003-b761-4a87-9b91-97ebd9797a5a)
+![IMG_0204](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/feb1b1c6-4a32-422c-a56f-928609b5953c)
+![IMG_0205](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/60a6ece8-31b9-4b3e-bd25-ee425e3be56e)
+
 
 Ik ben verder gegaan in figma en heb een aantal verschillende prototypes gemaakt.
 
-![image](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/56349a82-363c-4db1-a2cf-320e8161c715)
+![Screenshot from 2023-06-14 10-16-14](https://github.com/DaanKorver/level30wizards-commerce/assets/30351629/521f6e9f-db14-47e8-b870-4c5925b35f37)
+
 
 ### Feedback
 Tussendoor ben ik tijdens een terugkomdag langs Berat geweest om te vragen voor feedback. Hier heb ik samen met hem mijn ontwerp bekeken en heeft hij mij feedback gegegeven. 
