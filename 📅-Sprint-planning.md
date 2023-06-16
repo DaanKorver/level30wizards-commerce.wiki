@@ -26,11 +26,16 @@ Sprint 4 - 7 Jun.
 - [ ] Basis pagina met fetch naar de backend
 
 ## 🙂 Sprint 2
-- [ ] Meer Schetsen
-- [ ] Digitaal ontwerp
-- [ ] Begin maken aan de stack
-- [ ] Basis pagina met fetch naar de backend
-- [ ] Homepage
+- [x] Meer Schetsen
+- [x] Digitaal ontwerp
+- [x] Begin maken aan de stack
+- [x] Basis pagina met fetch naar de backend
+- [x] Homepage
 
 ## 😅 Sprint 3
+- [x] Shopify intergratie
+- [x] Cart
+- [x] Betaling
 ## 🤯 Sprint 4
+- [x] Puntjes op de I
+- [x] Ontwikkeldocument
